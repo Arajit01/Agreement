@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Service Agreement - Arajit Halder</title>
+
+    <style>
+        :root {
+            --accent: #00eaff;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f4f4;
+            color: var(--text);
+            padding: 20px;
+        }
+
+        .contract-container {
+            max-width: 850px;
+            margin: auto;
+            background: #fff;
+            padding: 50px;
+            border-top: 10px solid var(--accent);
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 20px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 16px;
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+            margin-top: 25px;
+        }
+
+        p, li {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .details-box {
+            display: flex;
+            justify-content: space-between;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* ===== SIGNATURE SECTION ===== */
+       .signature-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+  .sig-box {
+    width: 45%;
+    text-align: center;
+    border-top: 1px solid #000;
+    padding-top: 4px;
+    margin-top: 20px;
+    page-break-inside: avoid;
+}
+
+.signature-img {
+    max-width: 220px;
+    height: auto;
+    display: block;
+}
+
+.sig-box p {
+    margin: 4px 0 0;
+}
+
+        @media print {
+            body { background: none; padding: 0; }
+            .contract-container { box-shadow: none; border: none; }
+            .btn-print { display: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contract-container">
+
+    <div class="header">
+        <div>
+            <h2 style="margin:0;">ARAJIT HALDER</h2>
+            <p style="margin:0;font-size:12px;">Modern Graphic Designer</p>
+        </div>
+        <div style="text-align:right;font-size:14px;">
+            <p><strong>WhatsApp:</strong> +91 6295577953</p>
+            <p><strong>Email:</strong> arajithalder123@gmail.com</p>
+        </div>
+    </div>
+
+    <h2>Graphic Design Service Agreement</h2>
+
+    <div class="details-box">
+        <div>
+            <p><strong>Designer:</strong> Arajit Halder</p>
+            <p><strong>Date:</strong> December 17, 2025</p>
+        </div>
+        <div style="text-align:right;">
+            <p><strong>Client:</strong> ____________________</p>
+            <p><strong>Project:</strong> ____________________</p>
+        </div>
+    </div>
+
+    <h3>1. Scope of Service</h3>
+    <ul>
+        <li>Logo, branding & graphic design services as agreed.</li>
+        <li>Revisions as per selected plan.</li>
+    </ul>
+
+    <h3>2. Payment Terms</h3>
+    <ul>
+        <li>50% advance (non-refundable).</li>
+        <li>50% before final delivery.</li>
+    </ul>
+
+    <h3>3. Ownership & Copyright</h3>
+    <p>Client receives full rights after final payment. Designer may showcase work in portfolio.</p>
+
+    <h3>4. Client Responsibilities</h3>
+    <p>Timely feedback is required. Delays may affect delivery schedule.</p>
+
+    <h3>5. Cancellation & Refunds</h3>
+    <p>100% refund if canceled before work starts. No refund after final approval.</p>
+
+
+    <!-- SIGNATURES -->
+
+    <div class="signature-section">
+
+        <!-- Designer Signature -->
+        <div class="sig-box">
+<img src="Sign.png" alt="Arajit Halder Signature" class="signature-img">
+            <p><strong>Designer Signature</strong></p>
+            <p>(Arajit Halder)</p>
+        </div>
+
+        <!-- Client Signature -->
+        <div class="sig-box">
+            <p style="margin-top:65px;"><strong>Client Signature</strong></p>
+            <p>(Authorized Signatory)</p>
+        </div>
+
+    </div>
+
+    <div class="btn-print" style="text-align:center; margin-top:40px;">
+        <button onclick="window.print()"
+            style="padding:10px 20px; background:#000; color:#fff; border:none; border-radius:5px; cursor:pointer;">
+            Save as PDF / Print
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>
